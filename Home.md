@@ -4,7 +4,6 @@ In this branch, we have added support for Vue-select and datetime (pikaday)
 rule for select2 
 `{`
             `type: "select2",`
-
             `id: "select2-field",`
             `label: "A Select2 Field",`
             `//selected:[{id:1,label:'A'}],`

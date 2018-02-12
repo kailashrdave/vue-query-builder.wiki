@@ -1,7 +1,8 @@
 Welcome to the vue-query-builder wiki!
-In this branch, we have added support for Vue-select and datetime (pikaday)
+In this branch, we have added support for bootstrap4 and support to Vue-select and datetime (pikaday)
 
 rule for select2 
+
 `{`
             `type: "select2",`
             `id: "select2-field",`
@@ -18,6 +19,7 @@ rule for select2
           `}`
 
 datetime
+
 `{`
             `type: "date",`
             `id: "date-field",`
